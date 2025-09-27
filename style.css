@@ -1,0 +1,143 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    font-family: "DM Sans", sans-serif;
+}
+
+
+.container {
+    width: 1125px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 40px;
+    /* width: 1069.9px;
+    height: 60px ; */
+
+}
+
+.header ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.get {
+    width: 211px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: #FF7143;
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+    border: none;
+}
+
+.ovaa {
+    display: flex;
+    justify-content: space-between;
+}
+
+.image-stack {
+  position: relative;   
+  width: 300px;        
+  height: 300px;       
+}
+
+image-stack img {
+  position: absolute;   
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+.img-top {
+  opacity: 0.8; 
+}
+
+.reset {
+    /* width: 1146px ;
+    height: 644px ;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin: 0 auto; */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0;
+    gap: 200px ;
+}
+
+.hh {
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 77px;
+    font-family: "DM Sans", sans-serif;
+}
+
+.pp {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+.star {
+    width: 211px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: #5454D4;
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+    border: none;
+
+
+}
+
+.imm {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inde {
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    gap: 300px;
+    padding: 70px 0;
+
+    .ime{
+        font-size: 50px;
+        line-height: 57px;
+        font-weight: 700;
+        }
+    
+    .pla{
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 30px;
+    }
+    
+    .more {
+        color: #5454D4;
+        font-weight: 700;
+        font-size: 17px;
+        line-height: 200%;
+    }
+}
+
+
+
